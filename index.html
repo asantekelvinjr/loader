@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El Mago Loader</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loading-page">
+      <svg
+        id="svg"
+        viewBox="0 0 300 265"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="xMidYMid meet"
+        class="rotate-x-180"
+      >
+        <g transform="scale(0.1,0.1)">
+          <path
+            class="stroke-white fill-none stroke-3 animate-draw"
+            d="M590 1728 c-24 -27 -25 -25 3 -68 54 -86 128 -177 152 -188 18 -8 111 -12 305 -12 l278 0 198 -271 c207 -285 236 -319 269 -319 36 0 64 29 203 213 l137 182 5 -326 c5 -303 6 -328 24 -348 11 -12 23 -21 29 -21 24 0 205 230 232 294 12 29 15 105 15 426 0 411 -3 437 -45 454 -9 3 -68 6 -132 6 l-115 0 -32 -33 c-17 -18 -93 -117 -168 -220 -76 -103 -142 -187 -147 -187 -5 0 -79 96 -165 214 -86 118 -163 217 -172 220 -9 3 -204 6 -434 6 -418 0 -419 0 -440 -22z m1026 -244 c91 -125 169 -234 174 -243 11 -20 -4 -39 194 236 l168 232 120 3 c66 2 122 1 124 -1 2 -2 4 -190 4 -417 l0 -413 -88 -118 c-49 -65 -97 -131 -107 -146 -10 -15 -20 -26 -22 -24 -6 7 -3 743 3 777 8 39 -7 38 -30 -1 -10 -18 -91 -128 -178 -245 -123 -164 -165 -214 -182 -214 -14 1 -35 20 -66 65 -25 35 -121 169 -215 297 l-170 233 -295 -3 -295 -3 -75 103 c-41 56 -76 104 -78 107 -1 4 190 5 424 4 l426 -3 164 -226z"
+          />
+          <path
+            class="stroke-white fill-none stroke-3 animate-draw"
+            d="M590 1270 c-30 -30 -33 -60 -27 -244 4 -94 7 -231 7 -303 0 -120 2 -135 20 -153 20 -20 33 -20 590 -20 566 0 569 0 589 21 13 14 17 28 13 40 -13 34 -135 200 -156 212 -15 8 -129 13 -391 17 l-370 5 -3 74 c-2 53 1 77 10 82 7 5 129 9 271 9 244 0 258 1 277 20 11 11 20 26 20 34 0 18 -103 163 -141 199 l-29 27 -330 0 c-315 0 -331 -1 -350 -20z m711 -66 c17 -26 51 -71 75 -100 l44 -54 -302 0 -303 0 2 -126 1 -125 394 1 393 0 75 -102 c41 -56 76 -104 78 -107 1 -4 -258 -5 -575 -4 l-578 3 -3 330 -2 330 334 0 335 0 32 -46z"
+          />
+        </g>
+      </svg>
+
+      <div class="name-container">
+        <h2 class="logo-name">El Mago</h2>
+      </div>
+    </div>
+
+    <!-- Main Content (hidden until loader completes) -->
+    <div class="content">
+      <h1>Designed and developed by <span>
+        <a href="https://x.com/asantekelvinjr"
+        target="_blank"
+         id="name">El Mago</a>
+      </span></h1>
+    </div>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
